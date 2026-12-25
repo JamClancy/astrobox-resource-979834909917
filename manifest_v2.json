@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979834909917",
+    "restype": "watchface",
+    "name": "Turbo 3 Cockpit",
+    "description": "Turbo 3 Cockpit 把赛车仪表的切角数字搬到了手腕上。上排用米白色显示小时，下排用橙红色显示分钟。时间跟随系统的 12 或 24 小时制。\n\n右侧的分段柱显示心率，底部两条刻度分别对应步数和剩余电量。切到息屏显示后，数字只留下双色轮廓，英文日期保留在左上角。\n\n适用于小米手环 10 Pro。心率、步数和电量来自手环系统，息屏显示需在设备上开启。",
+    "preview": [
+      "media/preview-01-cockpit.jpg",
+      "media/preview-02-gauges.jpg",
+      "media/preview-03-aod.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "bandbbs_5198743",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.10.0",
+      "file_name": "downloads/turbo-3-cockpit-0.1.0.face",
+      "versionCode": 2560
+    }
+  },
+  "ext": {}
+}
